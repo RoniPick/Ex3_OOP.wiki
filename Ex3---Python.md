@@ -22,7 +22,7 @@
 
   - **Tsp(list cities):** this algorithm get a list of cities/node's id and return a  tuple that contains a list of the nodes that are in the shortest path that visits all the cities/nodes that given to us, and the overall distance. 
     
-    for more information about the TSP problem: [TSP problem]![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPython_(programming_language)&psig=AOvVaw3Hzusq75UvWGAAAXYvO8bx&ust=1640607982171000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPC-g5K7gfUCFQAAAAAdAAAAABAD)(https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+    for more information about the TSP problem: [TSP problem]![](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
   - **save_to_json()/load_from_json():** saving the graph to Json object and loading the graph from Json String.  
 
 ![uml](https://github.com/RoniPick/Ex3_OOP/blob/master/data/pictures/Ex3%20uml.png)

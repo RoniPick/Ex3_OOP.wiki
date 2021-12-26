@@ -45,8 +45,8 @@ X - more then 5 minuets to run.
 
 ## _How to run:_
 In order to run the program, all you need to do is to open the program in pycharm, then there are few classes, choose the "main.py" class and there are 4 different checks, you can choose:
-# if you want to run them you need to copy your json file name of path in check1 or check2 and to change in the last function __main__ you need to change the number of the check. check0 and check3 are randoms graph, you can change the number og the Nodes and add egdes as you wish.
-# if you want to run your oun json file - 
+- if you want to run them you need to copy your json file name of path in check1 or check2 and to change in the last function __main__ you need to change the number of the check. check0 and check3 are randoms graph, you can change the number og the Nodes and add egdes as you wish.
+- if you want to run your oun json file - 
 
  java -jar Ex2.jar "your json file name"  - you can enter any graph writen in json you would like. 
  

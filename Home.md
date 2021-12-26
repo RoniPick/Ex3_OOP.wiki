@@ -6,7 +6,7 @@ Before we start to talk about our task in python, let's talk about graphs.
 
 **Graph** is a structure amounting to a set of objects in which some pairs of the objects are in some sense "related". The objects called vertices (also called nodes or points) and each of the related pairs of vertices is called an edge (also called link or line) Typically, a graph is depicted in diagrammatic form as a set of dots or circles for the vertices, joined by lines or curves for the edges.
 
-**Directed Graph** is a graph in which the edges have orientations. The edge (x,y) directed from x (the tail) to y (the head – the ->).
+**Directed Graph** is a graph in which the edges have orientations. The edge (x,y) directed from x (the tail) to y (the head – the arrow: ->).
 
 **Weighted Graph** is a graph in which a number (the weight) is assigned to each edge. Such weights might represent for example costs, lengths or capacities, depending on the problem at hand.
 

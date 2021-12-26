@@ -24,7 +24,7 @@
 
 ![uml](https://github.com/RoniPick/Ex3_OOP/blob/master/data/pictures/Ex3%20uml.png)
 
-## _Results Table Python:_
+## _Results Table:_
 
 | Number of Nodes/ Function |      Save      |      Load      |     shortestPath     |   Center   |      Tsp     |
 |---------------------------|----------------|----------------|----------------------|------------|--------------|
@@ -33,16 +33,7 @@
 |     100,000 Nodes         |   34.462 sec   |   8.841 sec    |        14 sec        |      X     |  212.4 sec   |
 
 
-## _Results Table Java:_
-
-| Number of Nodes/ Function |      Save      |      Load      |     shortestPath     |   Center   |      Tsp     |
-|---------------------------|----------------|----------------|----------------------|------------|--------------|
-|     1,000 Nodes           |     387 ms     |     205 ms     |        220 ms        |      X     |    284 ms    |
-|     10,000 Nodes          |    2.688 sec   |     544 ms     |        620 ms        |      X     |   1.48 sec   |
-|     100,000 Nodes         |    511.8 sec   |   3.486 sec    |        4 sec         |      X     |     8 sec    |
-
-
-X - more then 5 minuets to run. 
+X - more then 10 minuets to run. 
 
 ## _How to run:_
 In order to run the program, all you need to do is to open the program in pycharm, then there are few classes, choose the "main.py" class and there are 4 different checks, you can choose:

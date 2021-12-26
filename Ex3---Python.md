@@ -1,5 +1,3 @@
-# Ex3 - Python 
-
 ## _The classes_:
 
 - **Node class:** This class is designed to create a node/vertex in the graph. Each node in the graph has a unique key and a location- that represents a geo location <x,y,z> of the node in 3D space.

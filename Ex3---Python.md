@@ -23,16 +23,25 @@
   - **save_to_json()/load_from_json():** saving the graph to Json object and loading the graph from Json String.
 
 
-## _Results Table:_
+## _Results Table Python:_
 
-| Number of Nodes/ Function |  Isconnected   |  ShortestPath  |   shortestPathDist   |   Center   |      Tsp     |
+| Number of Nodes/ Function |      Save      |      Load      |     shortestPath     |   Center   |      Tsp     |
 |---------------------------|----------------|----------------|----------------------|------------|--------------|
-|     1,000 Nodes           |  500-700 ms    |  200-250 ms    |     400-700 ms       |      X     |  250-350 ms  |
-|     10,000 Nodes          |   45-50 sec    |  600-700 ms    |     40-45 sec        |      X     |     1 sec    |
-|     100,000 Nodes         |       X        |     5 sec      |          X           |      X     |     10 sec   |
-|     1,000,000 Nodes       |       X        |       X        |          X           |      X     |       X      |
+|     1,000 Nodes           |     187 ms     |      46 ms     |         62 ms        |  30.6 sec  |  781  ms     |
+|     10,000 Nodes          |   1.755 sec    |     374 ms     |        570 ms        |      X     |  9.43 sec    |
+|     100,000 Nodes         |   34.462 sec   |   8.841 sec    |        14 sec        |      X     |  212.4 sec    |
 
-X - more then 10 minuets to run. 
+
+## _Results Table Java:_
+
+| Number of Nodes/ Function |      Save      |      Load      |     shortestPath     |   Center   |      Tsp     |
+|---------------------------|----------------|----------------|----------------------|------------|--------------|
+|     1,000 Nodes           |     387 ms     |     205 ms     |        220 ms        |      X     |  284  ms     |
+|     10,000 Nodes          |    2.688 sec   |     544 ms     |        620 ms        |      X     |   1.48 sec    |
+|     100,000 Nodes         |    511.8 sec   |    3.486 sec   |         4 sec        |      X     |     8 sec    |
+
+
+X - more then 5 minuets to run. 
 
 ## _How to run:_
 In order to run the program, all you need to do is to download the jar file from github. Then, open the terminal/cmd and write the following:

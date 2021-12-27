@@ -41,7 +41,8 @@ X - more then 10 minuets to run.
 ## _How to run:_
 In order to run the program, all you need to do is to open the program in pycharm, then there are few classes, choose the "main.py" class and there are 4 different checks, you can choose:
 - if you want to run them you need to copy your json file name of path in check1 or check2 and to change in the last function __main__ you need to change the number of the check. check0 and check3 are randoms nodes in the graph, you can change the number of the Nodes and add edges as you wish.
-- if you want to run your own json file - we have a different function called enter_json, it's in the main and you only need to remove the - #, enter your path to your json file as a string "..../.json" and run - it will open the grapic of your graph. 
+- if you want to run your own json file - we have a different function called enter_json, it's in the main and you only need to remove the - #, enter your path to your json file as a string "..../.json" and run - it will open the grapic of your graph.
+ 
  if you would like to check different function on your graph you can add the following lines:
   - find TSP: you need to add the wanted nodes in [] ,e.g: print(g_algo.TSP([1, 2, 4]))
   - find Center: you just need to write the command: print(g_algo.centerPoint())

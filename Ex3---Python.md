@@ -44,12 +44,16 @@ In order to run the program, all you need to do is to open the program in pychar
 - if you want to run your own json file - we have a different function called enter_json, it's in the main and you only need to remove the - #, enter your path to your json file as a string "..../.json" and run - it will open the grapic of your graph.
  
  if you would like to check different function on your graph you can add the following lines:
-  - find TSP: you need to add the wanted nodes in [] ,e.g: print(g_algo.TSP([1, 2, 4]))
+  - find TSP: you need to add the wanted nodes in [] 
+     - e.g: print(g_algo.TSP([1, 2, 4]))
   - find Center: you just need to write the command: print(g_algo.centerPoint())
-  - find Shortest path: you need to add the wanted nodes in 2 variables, e.g: dist, path = g_algo.shortest_path(2, 20)
+
+  - find Shortest path: you need to add the wanted nodes in 2 variables
+     - e.g: dist, path = g_algo.shortest_path(2, 20)
     and then the commaned: print(dist, path)
+
   - if you want to save your graph into json file you need to write the command: g_algo.save_to_json(file + '_saved')
-    the file is your string json name, e.g: file = "C:/Users/User/Desktop/Ex3/src/data/T0.json", and it will save the 
-    graph as json file with the ending _saved.
+    the file is your string json name, and it will save the graph as json file with the ending _saved.
+     - e.g: file = "C:/Users/User/Desktop/Ex3/src/data/T0.json"
  
  

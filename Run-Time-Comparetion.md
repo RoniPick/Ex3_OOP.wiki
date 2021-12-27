@@ -1,5 +1,17 @@
 # Java VS Python
 
+## Computer specifications:
+ **Edition:** Windows 10 Pro
+
+ **Vertion:** 21H1
+
+ **Processor:** Intel(R) Core(TM) i7-5600U CPU @ 2.60GHz   2.59 GHz
+
+ **Installed RAM:** 16.0 GB (15.9 GB usable)
+
+ **System-type:** 64-bit operating system, x64-based processor
+ 
+
 ## _Results Table in Python:_
 
 | Number of Nodes/ Function |      Save      |      Load      |     shortestPath     |   Center   |      Tsp     |
